@@ -1,1 +1,3 @@
-# MOD Hotline Wiki and Docs
+Welcome to the MOD Hotline wiki and docs. This explains how to setup the hotline, log in, send messages, and how it works in the background.
+
+Unsure where to start? Perhaps check the setup and login page.
