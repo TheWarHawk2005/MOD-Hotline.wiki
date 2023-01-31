@@ -1,11 +1,11 @@
 Writing and sending messages via the hotline is simple and much like any other messenger, with a few key additions.
 Make sure you are logged in before attempting to send a message.
-### Basic Message
+## Basic Message
 Click the **new message** input box (located on the left of the screen, under the messages), and type a message (e.g. `hello guys!`). Click the ![image](https://user-images.githubusercontent.com/56003863/215616499-4d8eca24-953c-4970-9663-40f7a8565673.png) button to send your message.
 
 Your message should appear within one second.
 
-### Formatting Messages
+## Formatting Messages
 There are multiple formatting options to spice up your message on the right of the screen. To style your message, select the text you'd like to format and select a formatting option.
 
 ![image](https://user-images.githubusercontent.com/56003863/215614939-6a0eceec-6383-44dd-af16-1daaffae017d.png) Bold text  
@@ -19,4 +19,8 @@ Clicking these will wrap the selected text in a corresponding HTML tag. For exam
 
 Similarly, colored text will be formatted with `<span>` tags. Selecting `hello world` and clicking the red ![image](https://user-images.githubusercontent.com/56003863/215615347-d17e2cd9-18b6-4e20-a507-feb7e0598eb5.png) button will return `<span style="color:red">hello world</span>`.
 
-If the built in style tools are not sufficient, a user with knowledge of HTML and CSS can easily format their own messages.
+If the built in style tools are not sufficient, a user with knowledge of HTML and CSS can easily format their own messages.  
+
+## Extras
+There are several extra options when sending a message via the hotline, including dropdowns with preset Bean Codes and Chess Codes and a silence option.
+Selecting **Silence notification** will prevent your message from notifying the group, regardless of other users' notification preferences.
